@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>钱多多Plus - 美团官方出品</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        meituan: '#FFC107',
+                        meituanDark: '#FFB300',
+                        meituanBlack: '#222222',
+                        meituanGray: '#666666',
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .bg-meituan-gradient {
+                background: linear-gradient(135deg, #FFC107 0%, #FFD54F 100%);
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+        }
+    </style>
+</head>
+<body class="bg-white font-sans">
+    <!-- 导航栏 -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="w-10 h-10 bg-meituan rounded-lg flex items-center justify-center mr-3">
+                        <span class="text-meituanBlack font-bold text-lg">美</span>
+                    </div>
+                    <span class="text-xl font-bold text-meituanBlack">钱多多Plus</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-meituanBlack hover:text-meituanDark transition-colors font-medium">首页</a>
+                    <a href="#modules" class="text-meituanBlack hover:text-meituanDark transition-colors font-medium">产品模块</a>
+                    <a href="#features" class="text-meituanBlack hover:text-meituanDark transition-colors font-medium">核心能力</a>
+                    <a href="#solution" class="text-meituanBlack hover:text-meituanDark transition-colors font-medium">解决方案</a>
+                    <a href="#contact" class="bg-meituan text-meituanBlack px-6 py-2 rounded-full font-bold hover:bg-meituanDark transition-colors">立即开通</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主视觉区域 -->
+    <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24 bg-meituan-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 text-center md:text-left mb-12 md:mb-0">
+                    <div class="inline-block bg-white/90 text-meituanBlack px-4 py-1 rounded-full text-sm font-bold mb-6">
+                        🍜 美团官方出品
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-bold text-meituanBlack mb-6 text-shadow">
+                        一站式智慧餐饮<br>
+                        管理解决方案
+                    </h1>
+                    <p class="text-lg text-meituanBlack/80 mb-8 max-w-lg font-medium">
+                        专为餐饮商户打造，全面覆盖收银点餐、扫码点餐、外卖团购对接、会员营销<br>
+                        <span class="font-bold">特别适用于快餐 / 轻餐 / 茶饮业态商家</span>
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <button class="bg-meituanBlack text-white px-8 py-4 rounded-full font-bold hover:bg-black transition-colors shadow-lg">
+                            免费试用
+                        </button>
+                        <button class="bg-white text-meituanBlack px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition-colors">
+                            了解详情
+                        </button>
+                    </div>
+                    <p class="mt-6 text-meituanBlack/70 font-medium">
+                        <i class="fa fa-check-circle mr-2"></i>系统简洁稳定
+                        <span class="mx-3">·</span>
+                        <i class="fa fa-check-circle mr-2"></i>门店经营无忧
+                    </p>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="bg-white rounded-3xl p-6 shadow-2xl">
+                        <div class="w-80 bg-meituanBlack rounded-2xl p-5 text-white">
+                            <div class="flex items-center mb-4">
+                                <div class="w-10 h-10 bg-meituan rounded-lg flex items-center justify-center mr-3">
+                                    <i class="fa fa-desktop text-meituanBlack text-lg"></i>
+                                </div>
+                                <div>
+                                    <div class="font-bold">收银POS端</div>
+                                    <div class="text-sm text-gray-400">实时营业数据</div>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-white/10 rounded-lg p-3">
+                                    <div class="text-sm text-gray-400">今日营业额</div>
+                                    <div class="text-2xl font-bold text-meituan">¥ 8,652.00</div>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2 text-center">
+                                    <div class="bg-white/10 rounded-lg p-2">
+                                        <div class="text-lg font-bold text-meituan">126</div>
+                                        <div class="text-xs text-gray-400">订单数</div>
+                                    </div>
+                                    <div class="bg-white/10 rounded-lg p-2">
+                                        <div class="text-lg font-bold text-meituan">68</div>
+                                        <div class="text-xs text-gray-400">客单价</div>
+                                    </div>
+                                    <div class="bg-white/10 rounded-lg p-2">
+                                        <div class="text-lg font-bold text-meituan">89%</div>
+                                        <div class="text-xs text-gray-400">翻台率</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四大产品模块 -->
+    <section id="modules" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-meituanBlack mb-4">四大产品模块</h2>
+                <p class="text-meituanGray">系统简洁稳定，门店经营无忧</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-meituan">
+                    <div class="w-14 h-14 bg-meituan/20 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fa fa-desktop text-2xl text-meituanDark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-meituanBlack">收银端（POS）</h3>
+                    <p class="text-meituanGray mb-4">门店收银高效稳定，全场景覆盖</p>
+                    <ul class="text-sm text-meituanGray space-y-2">
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>开台/直接点餐、叫号取餐</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>美团/抖音团购核销</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>外卖自动接单</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>会员储值与小票打印</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-meituan">
+                    <div class="w-14 h-14 bg-meituan/20 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fa fa-mobile text-2xl text-meituanDark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-meituanBlack">管家App</h3>
+                    <p class="text-meituanGray mb-4">移动管理随时随地，经营尽在掌握</p>
+                    <ul class="text-sm text-meituanGray space-y-2">
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>菜单/菜品管理</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>员工权限、桌台配置</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>多维度财务、经营报表</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>会员及流水报表</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-meituan">
+                    <div class="w-14 h-14 bg-meituan/20 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fa fa-qrcode text-2xl text-meituanDark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-meituanBlack">扫码点餐</h3>
+                    <p class="text-meituanGray mb-4">扫码点餐更便捷，体验升级更省心</p>
+                    <ul class="text-sm text-meituanGray space-y-2">
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>先付/后付模式均支持</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>单人及多人协同点餐</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>推荐菜大图展示</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>支持注册会员使用权益</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border-2 border-transparent hover:border-meituan">
+                    <div class="w-14 h-14 bg-meituan/20 rounded-xl flex items-center justify-center mb-4">
+                        <i class="fa fa-crown text-2xl text-meituanDark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-meituanBlack">会员营销</h3>
+                    <p class="text-meituanGray mb-4">会员营销+促销驱动门店业绩增长</p>
+                    <ul class="text-sm text-meituanGray space-y-2">
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>阶梯储值、消费送券</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>6大门店促销活动</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>满减/特价/买赠等</li>
+                        <li><i class="fa fa-check text-meituanDark mr-2"></i>拉新促活，业绩倍增</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 八大核心能力 -->
+    <section id="features" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-meituanBlack mb-4">八大核心能力</h2>
+                <p class="text-meituanGray">全场景覆盖 · 多渠道整合 · 数据驱动决策</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-credit-card text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">全场景收银一体化</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">堂食、外卖、外带、团购、预点餐等全场景覆盖，一台设备搞定所有收款需求</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-cubes text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">多渠道订单统一处理</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">美团、抖音团购+淘宝闪购外卖+自有扫码点餐，订单统一接入处理</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-users text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">智能会员营销体系</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">成长等级、积分、储值、发券，提升复购与客户黏性，精准触达</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-tags text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">灵活促销配置能力</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">满减、折扣、特价菜、第二份半价、买赠，6种类型优惠促销活动</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-print text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">高效后厨与打印管理</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">分档口打印、整单/分单/合并打印，自定义小票，前台/后厨全支持</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-mobile text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">移动端管家App赋能</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">桌台管理、菜品管理、员工权限、经营报表，移动办公更高效</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-cutlery text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">扫码点餐体验升级</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">多人协同点餐、推荐菜展示、一键呼叫服务员，提升顾客就餐体验</p>
+                </div>
+                
+                <div class="bg-gray-50 rounded-xl p-5 hover:bg-meituan/10 transition-colors">
+                    <div class="flex items-center mb-3">
+                        <i class="fa fa-bar-chart text-meituanDark text-xl mr-3"></i>
+                        <h4 class="font-bold text-meituanBlack">数据驱动经营决策</h4>
+                    </div>
+                    <p class="text-sm text-meituanGray">营收概览、菜品排行、会员流水报表，多维数据助力科学决策</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 痛点解决方案对比 -->
+    <section id="solution" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-meituanBlack mb-4">对症下药 · 一一化解每个烦恼</h2>
+                <p class="text-meituanGray">餐厅老板的痛点 VS 钱多多Plus解决方案</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-4">
+                    <div class="flex items-center bg-white rounded-xl p-5 shadow-md border-l-4 border-meituan">
+                        <div class="w-8 h-8 bg-meituan text-meituanBlack rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">1</div>
+                        <div class="flex-1">
+                            <div class="text-red-500 font-medium mb-1"><i class="fa fa-times-circle mr-2"></i>多个收款码贴满台面，对账混乱费时</div>
+                            <div class="text-meituanDark font-medium"><i class="fa fa-arrow-right mr-2"></i>全场景聚合收款，自动生成收款汇总</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center bg-white rounded-xl p-5 shadow-md border-l-4 border-meituan">
+                        <div class="w-8 h-8 bg-meituan text-meituanBlack rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">2</div>
+                        <div class="flex-1">
+                            <div class="text-red-500 font-medium mb-1"><i class="fa fa-times-circle mr-2"></i>外卖与堂食订单分开处理，容易漏单出错</div>
+                            <div class="text-meituanDark font-medium"><i class="fa fa-arrow-right mr-2"></i>多渠道订单统一接入，自动接单不漏单</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center bg-white rounded-xl p-5 shadow-md border-l-4 border-meituan">
+                        <div class="w-8 h-8 bg-meituan text-meituanBlack rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">3</div>
+                        <div class="flex-1">
+                            <div class="text-red-500 font-medium mb-1"><i class="fa fa-times-circle mr-2"></i>月底对账靠手工，数据不准影响决策</div>
+                            <div class="text-meituanDark font-medium"><i class="fa fa-arrow-right mr-2"></i>收银报表自动生成，日/月报一键导出</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center bg-white rounded-xl p-5 shadow-md border-l-4 border-meituan">
+                        <div class="w-8 h-8 bg-meituan text-meituanBlack rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">4</div>
+                        <div class="flex-1">
+                            <div class="text-red-500 font-medium mb-1"><i class="fa fa-times-circle mr-2"></i>员工流动大，新人培训收银软件麻烦</div>
+                            <div class="text-meituanDark font-medium"><i class="fa fa-arrow-right mr-2"></i>系统简洁稳定，新员工30分钟上手</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center bg-white rounded-xl p-5 shadow-md border-l-4 border-meituan">
+                        <div class="w-8 h-8 bg-meituan text-meituanBlack rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">5</div>
+                        <div class="flex-1">
+                            <div class="text-red-500 font-medium mb-1"><i class="fa fa-times-circle mr-2"></i>不清楚哪道菜最赚钱，菜单调整缺依据</div>
+                            <div class="text-meituanDark font-medium"><i class="fa fa-arrow-right mr-2"></i>菜品排行实时更新，数据驱动菜单决策</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center bg-white rounded-xl p-5 shadow-md border-l-4 border-meituan">
+                        <div class="w-8 h-8 bg-meituan text-meituanBlack rounded-full flex items-center justify-center font-bold mr-4 flex-shrink-0">6</div>
+                        <div class="flex-1">
+                            <div class="text-red-500 font-medium mb-1"><i class="fa fa-times-circle mr-2"></i>促销活动难精准触达，老顾客运营靠感觉</div>
+                            <div class="text-meituanDark font-medium"><i class="fa fa-arrow-right mr-2"></i>6种促销灵活配置，精准营销老顾客</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 传统收银VS钱多多Plus -->
+    <section class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-meituanBlack mb-4">为什么选择钱多多Plus？</h2>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden border-2 border-meituan/30">
+                <table class="w-full">
+                    <thead>
+                        <tr class="bg-meituan/20">
+                            <th class="px-6 py-4 text-left font-bold text-meituanBlack">传统收银痛点</th>
+                            <th class="px-6 py-4 text-center font-bold text-meituanBlack">钱多多Plus</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr>
+                            <td class="px-6 py-4 text-meituanGray">点餐靠纸质菜单，效率低</td>
+                            <td class="px-6 py-4 text-center font-medium bg-meituan/10">✅ 扫码自助点餐，无需等待服务员</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-meituanGray">结账只支持现金，顾客不方便</td>
+                            <td class="px-6 py-4 text-center font-medium bg-meituan/10">✅ 微信/支付宝/银行卡/储值多种支付</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-meituanGray">外卖单靠人工录入，容易漏单</td>
+                            <td class="px-6 py-4 text-center font-medium bg-meituan/10">✅ 美团/淘宝闪购自动接单，零漏单</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-meituanGray">促销活动手动操作，易出错</td>
+                            <td class="px-6 py-4 text-center font-medium bg-meituan/10">✅ 6种促销类型一键配置，自动核销</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-meituanGray">会员信息记在纸上，流失严重</td>
+                            <td class="px-6 py-4 text-center font-medium bg-meituan/10">✅ 会员体系完善，积分储值留住老客</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-meituanGray">对账靠计算器，费时费力</td>
+                            <td class="px-6 py-4 text-center font-medium bg-meituan/10">✅ 报表自动生成，手机随时查看</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA区域 -->
+    <section id="contact" class="py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-meituan-gradient rounded-3xl p-8 md:p-12 text-center text-meituanBlack">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">钱多多Plus · 让每一笔生意更清晰</h2>
+                <p class="text-xl opacity-80 mb-8 max-w-2xl mx-auto font-medium">
+                    系统简洁稳定，门店经营无忧
+                </p>
+                <button class="bg-meituanBlack text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-black transition-colors shadow-lg">
+                    立即开通试用
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-meituanBlack text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-10 h-10 bg-meituan rounded-lg flex items-center justify-center mr-3">
+                        <span class="text-meituanBlack font-bold">美</span>
+                    </div>
+                    <span class="text-2xl font-bold">钱多多Plus</span>
+                </div>
+                <p class="text-gray-400 mb-6">美团官方出品 · 一站式智慧餐饮管理解决方案</p>
+                <div class="border-t border-gray-800 mt-8 pt-8 text-gray-500 text-sm">
+                    © 2024 钱多多Plus. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 平滑滚动 -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
